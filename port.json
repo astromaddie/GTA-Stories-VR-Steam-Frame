@@ -1,0 +1,33 @@
+{
+  "id": "gta",
+  "folder": "GTAStoriesVR",
+  "title": "GTA Stories VR",
+  "inputs": {
+    "lcs": "the Liberty City Stories ISO",
+    "vcs": "the Vice City Stories ISO"
+  },
+  "tool": null,
+  "extensions": [
+    ".iso"
+  ],
+  "local_build": true,
+  "executables": [
+    "lcs",
+    "vcs"
+  ],
+  "files": [
+    "lib/libjsoncpp.so.25",
+    "lib/libopenxr_loader.so.1",
+    "licenses/gta-stories-recompiled.txt",
+    "licenses/libjsoncpp25.txt",
+    "licenses/libopenxr-loader1.txt",
+    "licenses/mgs-snakes.txt"
+  ],
+  "state_dirs": [
+    "saves"
+  ],
+  "titles": {
+    "lcs": "Grand Theft Auto: Liberty City Stories VR",
+    "vcs": "Grand Theft Auto: Vice City Stories VR"
+  }
+}

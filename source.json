@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/batinium/gta-stories-recompiled.git",
+  "base": "8a895d2e3c71cc9aeab83c6a27049c4ee75111e5",
+  "port": "c43d0eef63c5e7923ff10b49edccdf806053e238",
+  "patch_sha256": "520b2137135ca8635e7646812659057d65181114fe7293ddf0197b366e8dfdcd",
+  "version": "0.1.0"
+}
